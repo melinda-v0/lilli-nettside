@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Til Lilli</title>
+    <link rel="stylesheet" href="lilli.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌸5 mnd med deg🌸</h1>
+        <button id="openLetter">Åpne meg</button>
+    </header>
+
+    <div id="letterModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal">&times;</span>
+
+            <h2>Kjære Lilli🌸</h2>
+            <p>
+                Vi har nå vært sammen i 5 måneder. Tiden går så jwla fort spør du meg, men det føles som jeg har kjent deg i evigheter.<br><br>
+                Dette har vært en vanskelig månede. Jeg ble diagnosert med ptsd og du med bpd.<br>
+                Det har vært utfordrende for oss begge, om det er individuelt eller sammmen.<br>
+                Men jeg mener at vi er ment for hverandre, så dette skal vi klare å komme oss gjennom.<br>
+                Du er den sterkeste personen jeg vet om og jeg vet at du kommer til å klare å håndtere denne diagnosen din som den boss ass bitchen du er, om du bare fortsetter.<br>
+                Du inspirerer meg til å ville fortsette også, og jeg ville ikke ha kommet så langt som dette om det ikke var for deg.<br><br>
+                Jeg elsker deg så mye Lilli og jeg vil bare fortsette med deg❤️<br><br>
+                Din, Melindapoo<br><br>
+                🎵Honey - Kehlani
+            </p>
+
+        </div>
+    </div>
+
+    <script>
+        const openBtn = document.getElementById("openLetter");
+        const modal = document.getElementById("letterModal");
+        const closeBtn = document.getElementById("closeModal");
+
+        openBtn.onclick = () => modal.style.display = "block";
+        closeBtn.onclick = () => modal.style.display = "none";
+        window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; }
+    </script>
+
+</body>
+</html>
